@@ -94,3 +94,7 @@ EOF
 
 source /etc/profile
 
+### 软件包依赖
+
+yum -y install gcc glibc libaio libstdc++ libstdc libncurses ld-linux 
+
