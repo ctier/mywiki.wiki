@@ -78,6 +78,10 @@ setenforce 0
 ### 安装mysql软件（sql 节点）
 
       wget https://repo.mysql.com//mysql80-community-release-el7-1.noarch.rpm
-rpm -ivh mysql80-community-release-el7-1.noarch.rpm
+      rpm -ivh mysql80-community-release-el7-1.noarch.rpm
+      yum install mysql-community-server
+      yum install mysql-router
+      yum install mysql-shell
 
+      
 
